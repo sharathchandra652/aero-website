@@ -7,11 +7,15 @@
   <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300..700;1,400&family=Jost:wght@300..700&display=swap" rel="stylesheet">
 
   <!-- Preconnects for Performance -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="dns-prefetch" href="https://digitour.housing.com">
+  <link rel="preload" as="image" href="videos/hero-poster.webp">
   <link rel="preload" as="image" href="./images/background/Pattern.webp">
 
   <!-- Canonical URL -->
@@ -177,10 +181,11 @@
     <section id=section-hero
       class="section-dark text-light no-top no-bottom relative overflow-hidden jarallax make-top-margin"
       style=height:auto;position:relative>
-      <div style="position:relative;padding-top:56.25%;"><video autoplay muted loop playsinline preload="auto"
+      <div style="position:relative;padding-top:56.25%;"><video autoplay muted loop playsinline preload="auto" poster="videos/hero-poster.webp"
           style="border:0;position:absolute;top:0;left:0;height:100%;width:100%;object-fit:cover;"
           title="Aero Villas – Luxury Villas in Shamshabad, Hyderabad">
-          <source src="images/Aero_croped_design.mp4" type="video/mp4">
+          <source src="videos/hero-720.mp4" type="video/mp4" media="(max-width: 767.98px)">
+          <source src="videos/hero-1080.mp4" type="video/mp4">
         </video>
       </div>
       <div class="gradient-edge-top op-6" style="pointer-events:none;"></div>
@@ -771,10 +776,10 @@
 
     <section id="section-connectivity-video" class="section-dark text-light no-top no-bottom relative overflow-hidden jarallax"
       style=height:auto;position:relative>
-      <div style="position:relative;padding-top:56.25%;"><video controls muted loop playsinline preload="metadata"
+      <div style="position:relative;padding-top:56.25%;"><video controls muted loop playsinline preload="none" poster="videos/connectivity-poster.webp"
           style="border:0;position:absolute;top:0;left:0;height:100%;width:100%;object-fit:cover;"
           title="Aero Villas Location and Connectivity Video">
-          <source src="videos/Aero Villas Intro Video (online-video-cutter.com) (1).mp4" type="video/mp4">
+          <source src="videos/connectivity-1080.mp4" type="video/mp4">
         </video>
       </div>
       <div class="gradient-edge-top op-6" style="pointer-events:none;"></div>
